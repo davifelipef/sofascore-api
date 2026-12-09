@@ -34,3 +34,31 @@ export type {
   Round,
   RoundsResponse
 } from "./types/round.js";
+
+export { Teams } from "./endpoints/teams.js";
+export { Players } from "./endpoints/players.js";
+
+export type {
+  Country,
+  MarketValue,
+  FieldTranslations
+} from "./types/common.js";
+
+export type {
+  Team,
+  TeamColors,
+  Manager,
+  City,
+  Venue,
+  VenueCoordinates,
+  Tournament,
+  PregameForm,
+  TeamResponse,
+  TeamsResponse
+} from "./types/team.js";
+
+export type {
+  Player,
+  PlayerResponse,
+  PlayersResponse
+} from "./types/player.js";

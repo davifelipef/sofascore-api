@@ -10,6 +10,8 @@ import { ValidationError } from "./errors.js";
 import { Championships } from "../endpoints/championships.js";
 import { Seasons } from "../endpoints/seasons.js";
 import { Rounds } from "../endpoints/rounds.js";
+import { Teams } from "../endpoints/teams.js";
+import { Players } from "../endpoints/players.js";
 
 /**
  * Main entry point for the Sofascore API library.
@@ -18,6 +20,8 @@ export class SofascoreClient {
   public readonly championships: Championships;
   public readonly seasons: Seasons;
   public readonly rounds: Rounds;
+  public readonly teams: Teams;
+  public readonly players: Players;
 
   constructor(
     private readonly transport: Transport
@@ -25,6 +29,8 @@ export class SofascoreClient {
     this.championships = new Championships(this);
     this.seasons = new Seasons(this);
     this.rounds = new Rounds(this);
+    this.teams = new Teams(this);
+    this.players = new Players(this);
   }
 
   /**
