@@ -1,9 +1,18 @@
 export { SofascoreClient } from "./client/client.js";
 
+export { Championships } from "./endpoints/championships.js";
+
 export type {
   Transport,
   RequestOptions
 } from "./client/transport.js";
+
+export type {
+  Sport,
+  Category,
+  Championship,
+  ChampionshipResponse
+} from "./types/championship.js";
 
 export {
   SofascoreError,

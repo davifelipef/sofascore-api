@@ -6,14 +6,19 @@ import type {
 import type { ZodType } from "zod";
 
 import { ValidationError } from "./errors.js";
+import { Championships } from "../endpoints/championships.js";
 
 /**
  * Main entry point for the Sofascore API library.
  */
 export class SofascoreClient {
+  public readonly championships: Championships;
+
   constructor(
     private readonly transport: Transport
-  ) {}
+  ) {
+    this.championships = new Championships(this);
+  }
 
   /**
    * Retrieves and validates data from an endpoint.
