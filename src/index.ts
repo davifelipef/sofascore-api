@@ -62,3 +62,16 @@ export type {
   PlayerResponse,
   PlayersResponse
 } from "./types/player.js";
+
+export { Matches } from "./endpoints/matches.js";
+
+export type {
+  Match,
+  MatchStatus,
+  MatchScore,
+  MatchTime,
+  MatchTournament,
+  MatchVenue,
+  MatchResponse,
+  MatchesResponse
+} from "./types/match.js";

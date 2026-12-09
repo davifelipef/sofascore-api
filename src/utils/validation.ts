@@ -11,3 +11,11 @@ export function validateId(
     );
   }
 }
+
+export function validatePage(page: number): void {
+  if (!Number.isSafeInteger(page) || page < 0) {
+    throw new RangeError(
+      "Page must be a non-negative integer."
+    );
+  }
+}

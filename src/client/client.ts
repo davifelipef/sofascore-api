@@ -2,16 +2,14 @@ import type {
   Transport,
   RequestOptions
 } from "./transport.js";
-
 import type { ZodType } from "zod";
-
 import { ValidationError } from "./errors.js";
-
 import { Championships } from "../endpoints/championships.js";
 import { Seasons } from "../endpoints/seasons.js";
 import { Rounds } from "../endpoints/rounds.js";
 import { Teams } from "../endpoints/teams.js";
 import { Players } from "../endpoints/players.js";
+import { Matches } from "../endpoints/matches.js";
 
 /**
  * Main entry point for the Sofascore API library.
@@ -22,6 +20,7 @@ export class SofascoreClient {
   public readonly rounds: Rounds;
   public readonly teams: Teams;
   public readonly players: Players;
+  public readonly matches: Matches;
 
   constructor(
     private readonly transport: Transport
@@ -31,6 +30,7 @@ export class SofascoreClient {
     this.rounds = new Rounds(this);
     this.teams = new Teams(this);
     this.players = new Players(this);
+    this.matches = new Matches(this);
   }
 
   /**
