@@ -6,10 +6,34 @@ import type {
   MatchesResponse
 } from "../types/match.js";
 
+import type {
+  LineupsResponse
+} from "../types/lineup.js";
+
+import type {
+  StatisticsResponse
+} from "../types/statistics.js";
+
+import type {
+  IncidentsResponse
+} from "../types/incident.js";
+
 import {
   matchResponseSchema,
   matchesResponseSchema
 } from "../schemas/match.schema.js";
+
+import {
+  lineupsResponseSchema
+} from "../schemas/lineup.schema.js";
+
+import {
+  statisticsResponseSchema
+} from "../schemas/statistics.schema.js";
+
+import {
+  incidentsResponseSchema
+} from "../schemas/incident.schema.js";
 
 import {
   validateId,
@@ -79,6 +103,45 @@ export class Matches {
       seasonId,
       "next",
       page,
+      options
+    );
+  }
+
+  async getLineups(
+    matchId: number,
+    options?: RequestOptions
+  ): Promise<LineupsResponse> {
+    validateId(matchId, "Match");
+
+    return this.client.request(
+      `/event/${matchId}/lineups`,
+      lineupsResponseSchema,
+      options
+    );
+  }
+
+  async getStatistics(
+    matchId: number,
+    options?: RequestOptions
+  ): Promise<StatisticsResponse> {
+    validateId(matchId, "Match");
+
+    return this.client.request(
+      `/event/${matchId}/statistics`,
+      statisticsResponseSchema,
+      options
+    );
+  }
+
+  async getIncidents(
+    matchId: number,
+    options?: RequestOptions
+  ): Promise<IncidentsResponse> {
+    validateId(matchId, "Match");
+
+    return this.client.request(
+      `/event/${matchId}/incidents`,
+      incidentsResponseSchema,
       options
     );
   }

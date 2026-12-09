@@ -75,3 +75,33 @@ export type {
   MatchResponse,
   MatchesResponse
 } from "./types/match.js";
+
+export type {
+  KitColor,
+  KitColors
+} from "./types/common.js";
+
+export type {
+  PlayerStatistics
+} from "./types/player-statistics.js";
+
+export type {
+  SeasonRatingCategory,
+  SeasonRatingBreakdown,
+  LineupPlayer,
+  MissingPlayer,
+  TeamLineup,
+  LineupsResponse
+} from "./types/lineup.js";
+
+export type {
+  StatisticItem,
+  StatisticGroup,
+  StatisticPeriod,
+  StatisticsResponse
+} from "./types/statistics.js";
+
+export type {
+  Incident,
+  IncidentsResponse
+} from "./types/incident.js";

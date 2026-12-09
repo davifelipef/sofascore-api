@@ -23,3 +23,15 @@ export const fieldTranslationsSchema = z.looseObject({
     z.string()
   ).optional()
 });
+
+export const kitColorSchema = z.looseObject({
+  primary: z.string(),
+  number: z.string(),
+  outline: z.string().optional(),
+  fancyNumber: z.string().optional()
+});
+
+export const kitColorsSchema = z.looseObject({
+  playerColor: kitColorSchema.optional(),
+  goalkeeperColor: kitColorSchema.optional()
+});
