@@ -1,3 +1,5 @@
+export { SofascoreClient } from "./client/client.js";
+
 export type {
   Transport,
   RequestOptions
