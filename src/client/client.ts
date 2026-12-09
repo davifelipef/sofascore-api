@@ -6,18 +6,25 @@ import type {
 import type { ZodType } from "zod";
 
 import { ValidationError } from "./errors.js";
+
 import { Championships } from "../endpoints/championships.js";
+import { Seasons } from "../endpoints/seasons.js";
+import { Rounds } from "../endpoints/rounds.js";
 
 /**
  * Main entry point for the Sofascore API library.
  */
 export class SofascoreClient {
   public readonly championships: Championships;
+  public readonly seasons: Seasons;
+  public readonly rounds: Rounds;
 
   constructor(
     private readonly transport: Transport
   ) {
     this.championships = new Championships(this);
+    this.seasons = new Seasons(this);
+    this.rounds = new Rounds(this);
   }
 
   /**

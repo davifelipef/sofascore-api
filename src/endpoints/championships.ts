@@ -1,6 +1,7 @@
 import type { SofascoreClient } from "../client/client.js";
 import type { RequestOptions } from "../client/transport.js";
 import type { Championship } from "../types/championship.js";
+import { validateId } from "../utils/validation.js";
 
 import {
   championshipResponseSchema,
@@ -22,11 +23,7 @@ export class Championships {
     id: number,
     options?: RequestOptions
   ): Promise<Championship> {
-    if (!Number.isSafeInteger(id) || id <= 0) {
-      throw new RangeError(
-        "Championship ID must be a positive integer."
-      );
-    }
+    validateId(id, "Championship");
 
     const response = await this.client.request(
       `/unique-tournament/${id}`,
