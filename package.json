@@ -1,0 +1,45 @@
+{
+  "name": "sofascore-api",
+  "version": "0.1.0",
+  "description": "An unofficial, modular, and strongly typed TypeScript library for accessing publicly available sports data from Sofascore.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepack": "npm run build"
+  },
+  "keywords": [
+    "sofascore",
+    "api",
+    "sports",
+    "football",
+    "soccer",
+    "typescript",
+    "sdk"
+  ],
+  "author": "Davi Felipe",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "playwright": "^1.65.2",
+    "zod": "^4.6.7"
+  }
+}
