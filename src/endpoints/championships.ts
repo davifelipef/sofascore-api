@@ -3,7 +3,8 @@ import type { RequestOptions } from "../client/transport.js";
 import type { Championship } from "../types/championship.js";
 
 import {
-  championshipResponseSchema
+  championshipResponseSchema,
+  championshipSearchResponseSchema
 } from "../schemas/championship.schema.js";
 
 /**
@@ -34,5 +35,33 @@ export class Championships {
     );
 
     return response.uniqueTournament;
+  }
+
+  /**
+   * Searches for championships by name.
+   *
+   * Results may include championships from multiple sports.
+   */
+  async search(
+    query: string,
+    options?: RequestOptions
+  ): Promise<Championship[]> {
+    const normalizedQuery = query.trim();
+
+    if (!normalizedQuery) {
+      throw new RangeError(
+        "Search query must not be empty."
+      );
+    }
+
+    const encodedQuery = encodeURIComponent(normalizedQuery);
+
+    const response = await this.client.request(
+      `/search/unique-tournaments/${encodedQuery}`,
+      championshipSearchResponseSchema,
+      options
+    );
+
+    return response.uniqueTournaments;
   }
 }

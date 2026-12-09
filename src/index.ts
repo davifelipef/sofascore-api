@@ -11,7 +11,8 @@ export type {
   Sport,
   Category,
   Championship,
-  ChampionshipResponse
+  ChampionshipResponse,
+  ChampionshipSearchResponse
 } from "./types/championship.js";
 
 export {

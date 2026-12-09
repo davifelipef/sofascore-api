@@ -4,7 +4,8 @@ import type {
   sportSchema,
   categorySchema,
   championshipSchema,
-  championshipResponseSchema
+  championshipResponseSchema,
+  championshipSearchResponseSchema
 } from "../schemas/championship.schema.js";
 
 export type Sport = z.infer<typeof sportSchema>;
@@ -17,4 +18,8 @@ export type Championship = z.infer<
 
 export type ChampionshipResponse = z.infer<
   typeof championshipResponseSchema
+>;
+
+export type ChampionshipSearchResponse = z.infer<
+  typeof championshipSearchResponseSchema
 >;

@@ -30,9 +30,16 @@ export const championshipSchema = z.looseObject({
   secondaryColorHex: z.string().optional(),
 
   startDateTimestamp: z.number().optional(),
-  endDateTimestamp: z.number().optional()
+  endDateTimestamp: z.number().optional(),
+
+  userCount: z.number().int().nonnegative().optional(),
+  displayInverseHomeAwayTeams: z.boolean().optional(),
 });
 
 export const championshipResponseSchema = z.looseObject({
   uniqueTournament: championshipSchema
+});
+
+export const championshipSearchResponseSchema = z.looseObject({
+  uniqueTournaments: z.array(championshipSchema)
 });
