@@ -105,3 +105,11 @@ export type {
   Incident,
   IncidentsResponse
 } from "./types/incident.js";
+
+export {
+  PlaywrightTransport
+} from "./transports/playwright.transport.js";
+
+export type {
+  PlaywrightTransportOptions
+} from "./transports/playwright.transport.js";
