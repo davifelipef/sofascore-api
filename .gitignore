@@ -28,3 +28,6 @@ playwright-report/
 # Operating systems
 .DS_Store
 Thumbs.db
+
+# npm package archives
+*.tgz

@@ -24,15 +24,36 @@
   },
   "keywords": [
     "sofascore",
+    "sofascore-api",
     "api",
+    "api-wrapper",
     "sports",
+    "sports-data",
     "football",
     "soccer",
+    "fantasy-football",
     "typescript",
+    "nodejs",
+    "playwright",
+    "zod",
     "sdk"
   ],
   "author": "Davi Felipe",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/davifelipef/sofascore-api.git"
+  },
+  "homepage": "https://github.com/davifelipef/sofascore-api#readme",
+  "bugs": {
+    "url": "https://github.com/davifelipef/sofascore-api/issues"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "devDependencies": {
     "@types/node": "^26.6.11",
     "tsx": "^4.23.15",

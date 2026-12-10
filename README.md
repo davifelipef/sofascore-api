@@ -58,6 +58,20 @@ to support additional sports in the future.
 
 ## Installation
 
+### Install from npm
+
+```bash
+npm install sofascore-api
+```
+
+Install the Chromium browser required by the Playwright transport:
+
+```bash
+npx playwright install chromium
+```
+
+### Install from Source
+
 Clone the repository:
 
 ```bash
@@ -569,11 +583,14 @@ Potential future improvements include:
 
 ## Development Status
 
-The project is currently in pre-release development.
+The project is currently in its initial public release (v0.1.0).
 
 The initial football resources and transport implementation
 have been validated through automated tests, including
 live integration tests.
+
+The library follows Semantic Versioning. Breaking changes
+may occur during the 0.x development cycle.
 
 As the underlying data source is unofficial and may change
 without notice, compatibility cannot be guaranteed indefinitely.
