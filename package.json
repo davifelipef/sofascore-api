@@ -1,7 +1,7 @@
 {
-  "name": "sofascore-api",
+  "name": "sofascore-sdk",
   "version": "0.1.0",
-  "description": "An unofficial, modular, and strongly typed TypeScript library for accessing publicly available sports data from Sofascore.",
+  "description": "An unofficial, modular, and strongly typed TypeScript SDK for accessing publicly available sports data from Sofascore.",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -24,6 +24,7 @@
   },
   "keywords": [
     "sofascore",
+    "sofascore-sdk",
     "sofascore-api",
     "api",
     "api-wrapper",
@@ -42,11 +43,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/davifelipef/sofascore-api.git"
+    "url": "git+https://github.com/davifelipef/sofascore-sdk.git"
   },
-  "homepage": "https://github.com/davifelipef/sofascore-api#readme",
+  "homepage": "https://github.com/davifelipef/sofascore-sdk#readme",
   "bugs": {
-    "url": "https://github.com/davifelipef/sofascore-api/issues"
+    "url": "https://github.com/davifelipef/sofascore-sdk/issues"
   },
   "engines": {
     "node": ">=22"

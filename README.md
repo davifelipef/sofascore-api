@@ -1,17 +1,17 @@
-# Sofascore API
+# Sofascore SDK
 
-[![CI](https://github.com/davifelipef/sofascore-api/actions/workflows/ci.yml/badge.svg)](https://github.com/davifelipef/sofascore-api/actions/workflows/ci.yml)
+[![CI](https://github.com/davifelipef/sofascore-sdk/actions/workflows/ci.yml/badge.svg)](https://github.com/davifelipef/sofascore-sdk/actions/workflows/ci.yml)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-22%20%7C%2024-339933?logo=node.js&logoColor=white)
 
-An unofficial, open-source TypeScript library for accessing publicly
+An unofficial, open-source TypeScript SDK for accessing publicly
 available sports data from Sofascore.
 
 ## About
 
-Sofascore API provides a simple, modular, and strongly typed
-interface for accessing sports data through a unified API.
+Sofascore SDK provides a simple, modular, and strongly typed
+client interface for accessing sports data from Sofascore.
 
 The project was initially conceived as a data provider for Chapéu,
 a fantasy football application, but is developed as an independent
@@ -52,7 +52,7 @@ to support additional sports in the future.
 
 ## Requirements
 
-- Node.js 22 or later (recommended)
+- Node.js 22 or later (required; tested on Node.js 22 and 24)
 - npm
 - Chromium installed through Playwright
 
@@ -61,7 +61,7 @@ to support additional sports in the future.
 ### Install from npm
 
 ```bash
-npm install sofascore-api
+npm install sofascore-sdk
 ```
 
 Install the Chromium browser required by the Playwright transport:
@@ -75,8 +75,8 @@ npx playwright install chromium
 Clone the repository:
 
 ```bash
-git clone https://github.com/davifelipef/sofascore-api.git
-cd sofascore-api
+git clone https://github.com/davifelipef/sofascore-sdk.git
+cd sofascore-sdk
 ```
 
 Install the dependencies:
@@ -100,7 +100,7 @@ npm run build
 ## Quick Start
 
 ```typescript
-import { SofascoreClient, PlaywrightTransport } from "sofascore-api";
+import { SofascoreClient, PlaywrightTransport } from "sofascore-sdk";
 
 const client = new SofascoreClient(new PlaywrightTransport());
 
@@ -421,7 +421,7 @@ The library provides a structured error hierarchy.
 Invalid method arguments may also result in a `RangeError`.
 
 ```typescript
-import { HttpError, TransportError, ValidationError } from "sofascore-api";
+import { HttpError, TransportError, ValidationError } from "sofascore-sdk";
 
 try {
   const match = await client.matches.get(15235688);
@@ -583,7 +583,7 @@ Potential future improvements include:
 
 ## Development Status
 
-The project is currently in its initial public release (v0.1.0).
+The project is in its initial 0.x development cycle (v0.1.0).
 
 The initial football resources and transport implementation
 have been validated through automated tests, including
