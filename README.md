@@ -1,5 +1,10 @@
 # Sofascore API
 
+[![CI](https://github.com/davifelipef/sofascore-api/actions/workflows/ci.yml/badge.svg)](https://github.com/davifelipef/sofascore-api/actions/workflows/ci.yml)
+![License](https://img.shields.io/badge/license-MIT-blue)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-22%20%7C%2024-339933?logo=node.js&logoColor=white)
+
 An unofficial, open-source TypeScript library for accessing publicly
 available sports data from Sofascore.
 
