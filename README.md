@@ -1,5 +1,7 @@
 # Sofascore SDK
 
+[![npm version](https://img.shields.io/npm/v/sofascore-sdk)](https://www.npmjs.com/package/sofascore-sdk)
+[![npm downloads](https://img.shields.io/npm/dm/sofascore-sdk)](https://www.npmjs.com/package/sofascore-sdk)
 [![CI](https://github.com/davifelipef/sofascore-sdk/actions/workflows/ci.yml/badge.svg)](https://github.com/davifelipef/sofascore-sdk/actions/workflows/ci.yml)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
@@ -583,7 +585,7 @@ Potential future improvements include:
 
 ## Development Status
 
-The project is in its initial 0.x development cycle (v0.1.0).
+The project is currently in its initial public release (v0.1.0).
 
 The initial football resources and transport implementation
 have been validated through automated tests, including
